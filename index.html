@@ -1,0 +1,194 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Encuesta Digital - Costa Ecuatoriana</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#0077b6,#00b4d8,#2a9d8f);
+padding:30px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+h1{
+text-align:center;
+color:#0077b6;
+}
+
+.question{
+margin:25px 0;
+}
+
+label{
+display:block;
+margin:8px 0;
+}
+
+button{
+background:#ffb703;
+border:none;
+padding:15px 25px;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#mensaje{
+margin-top:20px;
+font-size:20px;
+font-weight:bold;
+color:green;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Encuesta Digital</h1>
+
+<p>
+Ayúdanos a conocer tu opinión sobre la diversidad lingüística y cultural de la Costa ecuatoriana.
+</p>
+
+<form>
+
+<div class="question">
+<p><b>1. ¿Conocías las expresiones propias de la Costa ecuatoriana?</b></p>
+<label><input type="radio" name="p1"> Sí</label>
+<label><input type="radio" name="p1"> No</label>
+</div>
+
+<div class="question">
+<p><b>2. ¿Has escuchado la palabra "Pana"?</b></p>
+<label><input type="radio" name="p2"> Sí</label>
+<label><input type="radio" name="p2"> No</label>
+</div>
+
+<div class="question">
+<p><b>3. ¿Utilizas expresiones costeñas en tu vida diaria?</b></p>
+<label><input type="radio" name="p3"> Frecuentemente</label>
+<label><input type="radio" name="p3"> A veces</label>
+<label><input type="radio" name="p3"> Nunca</label>
+</div>
+
+<div class="question">
+<p><b>4. ¿Cuál conoces más?</b></p>
+<label><input type="radio" name="p4"> Bacán</label>
+<label><input type="radio" name="p4"> Chiro</label>
+<label><input type="radio" name="p4"> Pelado</label>
+<label><input type="radio" name="p4"> Jato</label>
+</div>
+
+<div class="question">
+<p><b>5. ¿Consideras importante conservar las expresiones regionales?</b></p>
+<label><input type="radio" name="p5"> Sí</label>
+<label><input type="radio" name="p5"> No</label>
+</div>
+
+<div class="question">
+<p><b>6. ¿Crees que todas las formas de hablar merecen respeto?</b></p>
+<label><input type="radio" name="p6"> Sí</label>
+<label><input type="radio" name="p6"> No</label>
+</div>
+
+<div class="question">
+<p><b>7. ¿Las expresiones costeñas forman parte de la identidad cultural?</b></p>
+<label><input type="radio" name="p7"> Sí</label>
+<label><input type="radio" name="p7"> No</label>
+</div>
+
+<div class="question">
+<p><b>8. ¿Has visitado la Costa ecuatoriana?</b></p>
+<label><input type="radio" name="p8"> Sí</label>
+<label><input type="radio" name="p8"> No</label>
+</div>
+
+<div class="question">
+<p><b>9. ¿Conoces alguna tradición costeña?</b></p>
+<label><input type="radio" name="p9"> Sí</label>
+<label><input type="radio" name="p9"> No</label>
+</div>
+
+<div class="question">
+<p><b>10. ¿Te gusta aprender sobre culturas regionales?</b></p>
+<label><input type="radio" name="p10"> Sí</label>
+<label><input type="radio" name="p10"> No</label>
+</div>
+
+<div class="question">
+<p><b>11. ¿Conoces el significado de "Chiro"?</b></p>
+<label><input type="radio" name="p11"> Sí</label>
+<label><input type="radio" name="p11"> No</label>
+</div>
+
+<div class="question">
+<p><b>12. ¿La diversidad lingüística enriquece al Ecuador?</b></p>
+<label><input type="radio" name="p12"> Sí</label>
+<label><input type="radio" name="p12"> No</label>
+</div>
+
+<div class="question">
+<p><b>13. ¿Te gustaría aprender más expresiones costeñas?</b></p>
+<label><input type="radio" name="p13"> Sí</label>
+<label><input type="radio" name="p13"> No</label>
+</div>
+
+<div class="question">
+<p><b>14. ¿Consideras valiosa la cultura costeña?</b></p>
+<label><input type="radio" name="p14"> Sí</label>
+<label><input type="radio" name="p14"> No</label>
+</div>
+
+<div class="question">
+<p><b>15. ¿Apoyas campañas para promover la identidad cultural ecuatoriana?</b></p>
+<label><input type="radio" name="p15"> Sí</label>
+<label><input type="radio" name="p15"> No</label>
+</div>
+
+<button type="button" onclick="enviar()">
+Enviar Encuesta
+</button>
+
+</form>
+
+<div id="mensaje"></div>
+
+</div>
+
+<script>
+
+function enviar(){
+
+document.getElementById("mensaje").innerHTML=
+"✅ ¡Gracias por participar en nuestra encuesta sobre la Costa ecuatoriana!";
+
+}
+
+</script>
+
+</body>
+</html>
+```
